@@ -1,0 +1,89 @@
+body {
+    background: linear-gradient(135deg, #e8f5e9 0%, #f7fafc 100%);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(60, 180, 75, 0.12);
+    max-width: 420px;
+    width: 100%;
+    padding: 36px 28px;
+}
+.card-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+.icon {
+    width: 48px;
+    height: 48px;
+    background: #006400;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+    font-size: 1.5rem;
+    color: #fff;
+}
+.card-header h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #006400;
+    margin-bottom: 6px;
+}
+.card-header p {
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+.form-group {
+    margin-bottom: 16px;
+}
+label {
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #333;
+    display: block;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f9f9f9;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+textarea {
+    resize: vertical;
+}
+.services-list ul {
+    list-style-type: disc;
+    margin: 0;
+    padding-left: 18px;
+    color: #006400;
+    font-weight: 500;
+}
+.submit-btn {
+    background: #006400;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: background 0.2s;
+    margin-top: 12px;
+}
+.submit-btn:hover {
+    background: #004d00;
+}
